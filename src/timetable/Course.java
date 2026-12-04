@@ -1,6 +1,5 @@
 package timetable;
 
-/** A course code and its title. */
 public class Course {
     private final String code;
     private final String title;
